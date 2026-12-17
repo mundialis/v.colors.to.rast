@@ -13,3 +13,5 @@ jobs:
       # dockerfile: docker/actinia-core-alpine/Dockerfile
       requirements: requirements.txt
       # pyproject: pyproject.toml
+    permissions:
+      contents: write
